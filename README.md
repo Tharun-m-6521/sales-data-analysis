@@ -40,7 +40,7 @@ Charts clearly show category-wise and product-wise sales distribution.
 Below are two charts generated from the analysis:  
 
 ### 1️⃣ Sales by Category  
-![Sales by Category](images/sales_by_category.png)  
+![Sales by Category](Sales_by_category.png)  
 
 ### 2️⃣ Top 5 Products by Revenue  
-![Top 5 Products](images/top_products.png)  
+![Top 5 Products](Sales_by_product.png)  
